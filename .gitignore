@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.cache/
+outputs/*
+!outputs/.gitkeep
+checkpoints/*.pth
+checkpoints/*.tar

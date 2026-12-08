@@ -1,0 +1,8 @@
+# PyTorch 请先按 README 的说明安装（CUDA / CPU 索引不同），再执行本文件
+torch==2.1.2
+torchvision==0.16.2
+
+numpy==1.26.4
+Pillow==13.0.0
+gradio==6.33.0
+lpips==0.1.4
